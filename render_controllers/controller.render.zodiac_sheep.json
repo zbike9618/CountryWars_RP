@@ -1,0 +1,25 @@
+{
+	"format_version": "1.10.0",
+	"render_controllers": {
+		"controller.render.zodiac_sheep": {
+			"arrays": {
+				"geometries": {
+					"Array.geos": [
+						"Geometry.normal",
+						"Geometry.macho"
+					]
+				}
+			},
+			"geometry": "Array.geos[(query.has_property('cw:phase') && query.property('cw:phase') == 2) ? 1 : 0]",
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Texture.default"
+			]
+		}
+	}
+}
+

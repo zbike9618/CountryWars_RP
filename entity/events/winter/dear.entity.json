@@ -1,0 +1,47 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:dear",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/dear"
+			},
+			"geometry": {
+				"default": "geometry.dear"
+			},
+			"spawn_egg": {
+				"base_color": "#6B4423",
+				"overlay_color": "#D4AF37"
+			},
+			"scripts": {
+				"animate": [
+					"move_controller"
+				]
+			},
+			"animations": {
+				"walk": "animation.boss_reindeer.walk",
+				"roar_stomp": "animation.boss_reindeer.roar_stomp",
+				"charge_windup": "animation.boss_reindeer.charge_windup",
+				"charge_rush": "animation.boss_reindeer.charge_rush",
+				"charge_turn": "animation.boss_reindeer.charge_turn",
+				"charge_recovery": "animation.boss_reindeer.charge_recovery",
+				"frost_slash_windup": "animation.boss_reindeer.frost_slash_windup",
+				"frost_slash_swing": "animation.boss_reindeer.frost_slash_swing",
+				"phase2_awaken": "animation.boss_reindeer.phase2_awaken",
+				"ultimate_windup": "animation.boss_reindeer.ultimate_windup",
+				"ultimate_slam": "animation.boss_reindeer.ultimate_slam",
+				"ultimate_exhausted": "animation.boss_reindeer.ultimate_exhausted",
+				"dodge_left": "animation.boss_reindeer.dodge_left",
+				"dodge_right": "animation.boss_reindeer.dodge_right",
+				"dodge_back": "animation.boss_reindeer.dodge_back",
+				"move_controller": "controller.animation.boss_reindeer.move"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			]
+		}
+	}
+}

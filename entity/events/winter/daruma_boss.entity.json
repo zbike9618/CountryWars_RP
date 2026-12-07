@@ -1,0 +1,55 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:daruma_boss",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/daruma"
+			},
+			"geometry": {
+				"default": "geometry.daruma_boss"
+			},
+			"spawn_egg": {
+				"base_color": "#C41E1E",
+				"overlay_color": "#F2C94C"
+			},
+			"scripts": {
+				"animate": [
+					"main_controller"
+				]
+			},
+			"animations": {
+				"idle": "animation.daruma_boss.idle",
+				"bamboo_windup": "animation.daruma_boss.bamboo_windup",
+				"bamboo_slam": "animation.daruma_boss.bamboo_slam",
+				"quake_windup": "animation.daruma_boss.quake_windup",
+				"quake_slam": "animation.daruma_boss.quake_slam",
+				"spin_windup": "animation.daruma_boss.spin_windup",
+				"spin_barrage": "animation.daruma_boss.spin_barrage",
+				"fissure_windup": "animation.daruma_boss.fissure_windup",
+				"fissure_slam": "animation.daruma_boss.fissure_slam",
+				"meteor_windup": "animation.daruma_boss.meteor_windup",
+				"meteor_chant": "animation.daruma_boss.meteor_chant",
+				"ult_windup": "animation.daruma_boss.ult_windup",
+				"ult_cataclysm": "animation.daruma_boss.ult_cataclysm",
+				"fan_windup": "animation.daruma_boss.fan_windup",
+				"fan_blast": "animation.daruma_boss.fan_blast",
+				"donut_windup": "animation.daruma_boss.donut_windup",
+				"donut_blast": "animation.daruma_boss.donut_blast",
+				"laser_windup": "animation.daruma_boss.laser_windup",
+				"laser_sweep": "animation.daruma_boss.laser_sweep",
+				"boulder_windup": "animation.daruma_boss.boulder_windup",
+				"boulder_lob": "animation.daruma_boss.boulder_lob",
+				"barrier_ritual": "animation.daruma_boss.barrier_ritual",
+				"stagger_down": "animation.daruma_boss.stagger_down",
+				"main_controller": "controller.animation.daruma_boss.main"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			]
+		}
+	}
+}

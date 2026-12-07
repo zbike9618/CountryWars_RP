@@ -1,0 +1,55 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:zodiac_sheep",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/sheep"
+			},
+			"geometry": {
+				"normal": "geometry.zodiac_sheep",
+				"macho": "geometry.macho_sheep"
+			},
+			"spawn_egg": {
+				"base_color": "#F2F2F2",
+				"overlay_color": "#D9A773"
+			},
+			"scripts": {
+				"animate": [
+					"main_controller"
+				]
+			},
+			"animations": {
+				"p1_walk": "animation.zodiac_sheep.p1_walk",
+				"p1_cast_homing": "animation.zodiac_sheep.p1_cast_homing",
+				"p1_blink_cast": "animation.zodiac_sheep.p1_blink_cast",
+				"p1_meteor_bleat": "animation.zodiac_sheep.p1_meteor_bleat",
+				"p2_transform": "animation.zodiac_sheep.p2_transform",
+				"p2_idle": "animation.zodiac_sheep.p2_idle",
+				"p2_walk": "animation.zodiac_sheep.p2_walk",
+				"p2_rush_windup": "animation.zodiac_sheep.p2_rush_windup",
+				"p2_rush_combo": "animation.zodiac_sheep.p2_rush_combo",
+				"p2_rock_windup": "animation.zodiac_sheep.p2_rock_windup",
+				"p2_rock_throw": "animation.zodiac_sheep.p2_rock_throw",
+				"p2_lariat_windup": "animation.zodiac_sheep.p2_lariat_windup",
+				"p2_lariat_charge": "animation.zodiac_sheep.p2_lariat_charge",
+				"p2_bodypress_windup": "animation.zodiac_sheep.p2_bodypress_windup",
+				"p2_bodypress_slam": "animation.zodiac_sheep.p2_bodypress_slam",
+				"p2_clap_windup": "animation.zodiac_sheep.p2_clap_windup",
+				"p2_clap_smash": "animation.zodiac_sheep.p2_clap_smash",
+				"p2_fissure_windup": "animation.zodiac_sheep.p2_fissure_windup",
+				"p2_fissure_slam": "animation.zodiac_sheep.p2_fissure_slam",
+				"p2_grab_lunge": "animation.zodiac_sheep.p2_grab_lunge",
+				"p2_grab_slam": "animation.zodiac_sheep.p2_grab_slam",
+				"main_controller": "controller.animation.zodiac_sheep.main"
+			},
+			"render_controllers": [
+				"controller.render.zodiac_sheep"
+			]
+		}
+	}
+}
+

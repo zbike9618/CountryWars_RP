@@ -1,0 +1,41 @@
+{
+	"format_version": "1.20.10",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:projectile",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"blue_ice": "textures/entity/blocks/blue_ice",
+				"packed_ice": "textures/blocks/ice_packed",
+				"ice": "textures/blocks/ice",
+				"snow": "textures/blocks/snow",
+				"dirt": "textures/blocks/dirt",
+				"stone": "textures/blocks/stone",
+				"cobblestone": "textures/blocks/cobblestone",
+				"obsidian": "textures/blocks/obsidian",
+				"magma": "textures/blocks/magma",
+				"netherrack": "textures/blocks/netherrack",
+				"bamboo": "textures/entity/blocks/bamboo_spear",
+				"crimson_bamboo": "textures/entity/blocks/crimson_bamboo_spear",
+				"daruma_fireball": "textures/entity/blocks/daruma_fireball",
+				"gold_shuriken": "textures/entity/blocks/gold_shuriken",
+				"magma_pillar": "textures/entity/blocks/magma_pillar"
+			},
+			"geometry": {
+				"block": "geometry.block",
+				"bamboo_spear": "geometry.bamboo_spear",
+				"daruma_fireball": "geometry.daruma_fireball",
+				"gold_shuriken": "geometry.gold_shuriken",
+				"magma_pillar": "geometry.magma_pillar"
+			},
+			"scripts": {
+				"scale": "query.has_property('cw:scale') ? query.property('cw:scale') : 1.0"
+			},
+			"render_controllers": [
+				"controller.render.cw_projectile"
+			]
+		}
+	}
+}

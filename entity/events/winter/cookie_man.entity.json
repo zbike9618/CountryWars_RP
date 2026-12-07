@@ -1,0 +1,44 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:cookie_man",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/cookie_man"
+			},
+			"geometry": {
+				"default": "geometry.cookie_man"
+			},
+			"spawn_egg": {
+				"base_color": "#8E725E",
+				"overlay_color": "#FFFFFF"
+			},
+			"scripts": {
+				"animate": [
+					"main_controller"
+				]
+			},
+			"animations": {
+				"idle": "animation.cookie_man.idle",
+				"walk": "animation.cookie_man.walk",
+				"throw_windup": "animation.cookie_man.throw_windup",
+				"throw_combo": "animation.cookie_man.throw_combo",
+				"spin_windup": "animation.cookie_man.spin_windup",
+				"spin_dash": "animation.cookie_man.spin_dash",
+				"stomp_windup": "animation.cookie_man.stomp_windup",
+				"stomp_slam": "animation.cookie_man.stomp_slam",
+				"ult_windup": "animation.cookie_man.ult_windup",
+				"ult_burst": "animation.cookie_man.ult_burst",
+				"hop_dodge": "animation.cookie_man.hop_dodge",
+				"main_controller": "controller.animation.cookie_man.main"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			]
+		}
+	}
+}
+

@@ -1,0 +1,120 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.magma_pillar",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 4,
+				"visible_bounds_offset": [0, 1.2, 0]
+			},
+			"bones": [
+				{
+					"name": "pillar",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-5.5, 0, -5.5],
+							"size": [11, 13, 11],
+							"uv": {
+								"north": {"uv": [0, 12], "uv_size": [16, 20]},
+								"south": {"uv": [16, 12], "uv_size": [16, 20]},
+								"east": {"uv": [0, 12], "uv_size": [16, 20]},
+								"west": {"uv": [16, 12], "uv_size": [16, 20]},
+								"up": {"uv": [8, 8], "uv_size": [16, 16]},
+								"down": {"uv": [0, 16], "uv_size": [16, 16]}
+							}
+						},
+						{
+							"origin": [-2.8, 22, -2.8],
+							"size": [5.6, 10, 5.6],
+							"uv": {
+								"north": {"uv": [4, 0], "uv_size": [12, 16]},
+								"south": {"uv": [16, 0], "uv_size": [12, 16]},
+								"east": {"uv": [4, 0], "uv_size": [12, 16]},
+								"west": {"uv": [16, 0], "uv_size": [12, 16]},
+								"up": {"uv": [10, 4], "uv_size": [12, 12]},
+								"down": {"uv": [10, 4], "uv_size": [12, 12]}
+							}
+						},
+						{
+							"origin": [-1.3, 32, -1.3],
+							"size": [2.6, 7, 2.6],
+							"uv": {
+								"north": {"uv": [8, 0], "uv_size": [8, 12]},
+								"south": {"uv": [8, 0], "uv_size": [8, 12]},
+								"east": {"uv": [8, 0], "uv_size": [8, 12]},
+								"west": {"uv": [8, 0], "uv_size": [8, 12]},
+								"up": {"uv": [12, 2], "uv_size": [8, 8]},
+								"down": {"uv": [12, 2], "uv_size": [8, 8]}
+							}
+						}
+					]
+				},
+				{
+					"name": "mid_twist",
+					"parent": "pillar",
+					"pivot": [0, 16, 0],
+					"rotation": [0, 45, 0],
+					"cubes": [
+						{
+							"origin": [-4.2, 10, -4.2],
+							"size": [8.4, 14, 8.4],
+							"uv": {
+								"north": {"uv": [2, 6], "uv_size": [14, 20]},
+								"south": {"uv": [14, 6], "uv_size": [14, 20]},
+								"east": {"uv": [2, 6], "uv_size": [14, 20]},
+								"west": {"uv": [14, 6], "uv_size": [14, 20]},
+								"up": {"uv": [8, 8], "uv_size": [14, 14]},
+								"down": {"uv": [8, 8], "uv_size": [14, 14]}
+							}
+						}
+					]
+				},
+				{
+					"name": "shard_left",
+					"parent": "pillar",
+					"pivot": [-4, 3, 0],
+					"rotation": [0, 0, -24],
+					"cubes": [
+						{
+							"origin": [-6.5, 1, -2.5],
+							"size": [4, 14, 5],
+							"uv": {
+								"north": {"uv": [4, 4], "uv_size": [10, 20]},
+								"south": {"uv": [14, 4], "uv_size": [10, 20]},
+								"east": {"uv": [4, 4], "uv_size": [10, 20]},
+								"west": {"uv": [14, 4], "uv_size": [10, 20]},
+								"up": {"uv": [8, 8], "uv_size": [8, 8]},
+								"down": {"uv": [8, 8], "uv_size": [8, 8]}
+							}
+						}
+					]
+				},
+				{
+					"name": "shard_right",
+					"parent": "pillar",
+					"pivot": [4, 3, 0],
+					"rotation": [0, 0, 24],
+					"cubes": [
+						{
+							"origin": [2.5, 1, -2.5],
+							"size": [4, 14, 5],
+							"uv": {
+								"north": {"uv": [14, 4], "uv_size": [10, 20]},
+								"south": {"uv": [4, 4], "uv_size": [10, 20]},
+								"east": {"uv": [14, 4], "uv_size": [10, 20]},
+								"west": {"uv": [4, 4], "uv_size": [10, 20]},
+								"up": {"uv": [8, 8], "uv_size": [8, 8]},
+								"down": {"uv": [8, 8], "uv_size": [8, 8]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}
+

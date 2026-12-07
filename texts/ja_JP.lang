@@ -659,6 +659,19 @@ cw.help.commands.war.body=他国への宣戦布告や、戦争に関する情報
 entity.cw:airboard.name=エアボード
 entity.cw:dice.name=サイコロ
 entity.cw:core.name=コア
+entity.cw:pumpkinman.name=パンプキンマン
+entity.cw:wolfman.name=ウルフマン
+entity.cw:necromancer.name=ネクロマンサー
+entity.cw:dear.name=ディア
+item.spawn_egg.entity.cw:dear.name=ディアのスポーンエッグ
+entity.cw:zodiac_sheep.name=干支の羊
+entity.cw:zodiac_sheep_p2.name=§c§l暴走マッチョ羊
+item.spawn_egg.entity.cw:zodiac_sheep.name=干支の羊のスポーンエッグ
+entity.cw:cookie_man.name=クッキーマン
+item.spawn_egg.entity.cw:cookie_man.name=クッキーマンのスポーンエッグ
+entity.cw:daruma_boss.name=§4§l【レイドボス】巨大だるま
+item.spawn_egg.entity.cw:daruma_boss.name=巨大だるまのスポーンエッグ
+entity.cw:daruma_core.name=§e§lだるまの結界核
 
 ##グループ
 cw:itemGroup.name.playerdolls=プレイヤー像

@@ -646,6 +646,19 @@ cw.help.commands.war.body=Declare war or view war-related status.
 entity.cw:airboard.name=Airboard
 entity.cw:dice.name=Dice
 entity.cw:core.name=Core
+entity.cw:pumpkinman.name=Pumpkin Man
+entity.cw:wolfman.name=Wolf Man
+entity.cw:necromancer.name=Necromancer
+entity.cw:dear.name=Dear
+item.spawn_egg.entity.cw:dear.name=Spawn Dear
+entity.cw:zodiac_sheep.name=Zodiac Sheep
+entity.cw:zodiac_sheep_p2.name=§c§lBerserk Macho Sheep
+item.spawn_egg.entity.cw:zodiac_sheep.name=Spawn Zodiac Sheep
+entity.cw:cookie_man.name=Cookie Man
+item.spawn_egg.entity.cw:cookie_man.name=Spawn Cookie Man
+entity.cw:daruma_boss.name=§4§l[Raid Boss] Giant Daruma
+item.spawn_egg.entity.cw:daruma_boss.name=Spawn Giant Daruma
+entity.cw:daruma_core.name=§e§lDaruma Barrier Core
 
 ## Groups
 cw:itemGroup.name.playerdolls=Player Dolls

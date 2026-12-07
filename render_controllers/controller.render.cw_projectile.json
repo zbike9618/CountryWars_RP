@@ -1,0 +1,63 @@
+{
+	"format_version": "1.10.0",
+	"render_controllers": {
+		"controller.render.cw_projectile": {
+			"arrays": {
+				"geometries": {
+					"Array.geos": [
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.block",
+						"Geometry.bamboo_spear",
+						"Geometry.bamboo_spear",
+						"Geometry.daruma_fireball",
+						"Geometry.gold_shuriken",
+						"Geometry.magma_pillar"
+					]
+				},
+				"textures": {
+					"Array.skins": [
+						"Texture.blue_ice",
+						"Texture.blue_ice",
+						"Texture.packed_ice",
+						"Texture.ice",
+						"Texture.snow",
+						"Texture.dirt",
+						"Texture.stone",
+						"Texture.cobblestone",
+						"Texture.obsidian",
+						"Texture.magma",
+						"Texture.netherrack",
+						"Texture.bamboo",
+						"Texture.crimson_bamboo",
+						"Texture.daruma_fireball",
+						"Texture.gold_shuriken",
+						"Texture.magma_pillar"
+					]
+				}
+			},
+			"geometry": "Array.geos[query.has_property('cw:tex_index') ? query.property('cw:tex_index') : 0]",
+			"part_visibility": [
+				{
+					"*": "query.has_property('cw:tex_index') && query.property('cw:tex_index') > 0"
+				}
+			],
+			"materials": [
+				{
+					"*": "Material.default"
+				}
+			],
+			"textures": [
+				"Array.skins[query.has_property('cw:tex_index') ? query.property('cw:tex_index') : 0]"
+			]
+		}
+	}
+}

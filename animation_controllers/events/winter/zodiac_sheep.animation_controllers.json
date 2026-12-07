@@ -1,0 +1,219 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.zodiac_sheep.main": {
+			"initial_state": "p1_idle",
+			"states": {
+				"p1_idle": {
+					"transitions": [
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p2_idle": "query.has_property('cw:phase') && query.property('cw:phase') == 2" },
+						{ "p1_cast_homing": "query.has_property('cw:action_state') && query.property('cw:action_state') == 1" },
+						{ "p1_blink_cast": "query.has_property('cw:action_state') && query.property('cw:action_state') == 2" },
+						{ "p1_meteor_bleat": "query.has_property('cw:action_state') && query.property('cw:action_state') == 3" },
+						{ "p1_walk": "query.modified_move_speed > 0.05" }
+					],
+					"blend_transition": 0.15
+				},
+				"p1_walk": {
+					"animations": [ "p1_walk" ],
+					"transitions": [
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p2_idle": "query.has_property('cw:phase') && query.property('cw:phase') == 2" },
+						{ "p1_cast_homing": "query.has_property('cw:action_state') && query.property('cw:action_state') == 1" },
+						{ "p1_blink_cast": "query.has_property('cw:action_state') && query.property('cw:action_state') == 2" },
+						{ "p1_meteor_bleat": "query.has_property('cw:action_state') && query.property('cw:action_state') == 3" },
+						{ "p1_idle": "query.modified_move_speed <= 0.05" }
+					],
+					"blend_transition": 0.15
+				},
+				"p1_cast_homing": {
+					"animations": [ "p1_cast_homing" ],
+					"transitions": [
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p1_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p1_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.15
+				},
+				"p1_blink_cast": {
+					"animations": [ "p1_blink_cast" ],
+					"transitions": [
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p1_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p1_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.12
+				},
+				"p1_meteor_bleat": {
+					"animations": [ "p1_meteor_bleat" ],
+					"transitions": [
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p1_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p1_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.15
+				},
+				"p2_transform": {
+					"animations": [ "p2_transform" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.2
+				},
+				"p2_idle": {
+					"animations": [ "p2_idle" ],
+					"transitions": [
+						{ "p1_idle": "query.has_property('cw:phase') && query.property('cw:phase') == 1" },
+						{ "p2_transform": "query.has_property('cw:action_state') && query.property('cw:action_state') == 4" },
+						{ "p2_rush_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 5" },
+						{ "p2_rush_combo": "query.has_property('cw:action_state') && query.property('cw:action_state') == 6" },
+						{ "p2_rock_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 7" },
+						{ "p2_rock_throw": "query.has_property('cw:action_state') && query.property('cw:action_state') == 8" },
+						{ "p2_lariat_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 9" },
+						{ "p2_lariat_charge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 10" },
+						{ "p2_bodypress_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 11" },
+						{ "p2_bodypress_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 12" },
+						{ "p2_clap_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 13" },
+						{ "p2_clap_smash": "query.has_property('cw:action_state') && query.property('cw:action_state') == 14" },
+						{ "p2_fissure_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 15" },
+						{ "p2_fissure_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 16" },
+						{ "p2_grab_lunge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 17" },
+						{ "p2_grab_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 18" },
+						{ "p2_walk": "query.modified_move_speed > 0.05" }
+					],
+					"blend_transition": 0.14
+				},
+				"p2_walk": {
+					"animations": [ "p2_walk" ],
+					"transitions": [
+						{ "p2_rush_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 5" },
+						{ "p2_rock_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 7" },
+						{ "p2_lariat_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 9" },
+						{ "p2_bodypress_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 11" },
+						{ "p2_clap_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 13" },
+						{ "p2_fissure_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 15" },
+						{ "p2_grab_lunge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 17" },
+						{ "p2_idle": "query.modified_move_speed <= 0.05" }
+					],
+					"blend_transition": 0.14
+				},
+				"p2_rush_windup": {
+					"animations": [ "p2_rush_windup" ],
+					"transitions": [
+						{ "p2_rush_combo": "query.has_property('cw:action_state') && query.property('cw:action_state') == 6" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"p2_rush_combo": {
+					"animations": [ "p2_rush_combo" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.15
+				},
+				"p2_rock_windup": {
+					"animations": [ "p2_rock_windup" ],
+					"transitions": [
+						{ "p2_rock_throw": "query.has_property('cw:action_state') && query.property('cw:action_state') == 8" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.1
+				},
+				"p2_rock_throw": {
+					"animations": [ "p2_rock_throw" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.15
+				},
+				"p2_lariat_windup": {
+					"animations": [ "p2_lariat_windup" ],
+					"transitions": [
+						{ "p2_lariat_charge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 10" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.1
+				},
+				"p2_lariat_charge": {
+					"animations": [ "p2_lariat_charge" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.15
+				},
+				"p2_bodypress_windup": {
+					"animations": [ "p2_bodypress_windup" ],
+					"transitions": [
+						{ "p2_bodypress_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 12" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.1
+				},
+				"p2_bodypress_slam": {
+					"animations": [ "p2_bodypress_slam" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.18
+				},
+				"p2_clap_windup": {
+					"animations": [ "p2_clap_windup" ],
+					"transitions": [
+						{ "p2_clap_smash": "query.has_property('cw:action_state') && query.property('cw:action_state') == 14" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.1
+				},
+				"p2_clap_smash": {
+					"animations": [ "p2_clap_smash" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.14
+				},
+				"p2_fissure_windup": {
+					"animations": [ "p2_fissure_windup" ],
+					"transitions": [
+						{ "p2_fissure_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 16" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.1
+				},
+				"p2_fissure_slam": {
+					"animations": [ "p2_fissure_slam" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.16
+				},
+				"p2_grab_lunge": {
+					"animations": [ "p2_grab_lunge" ],
+					"transitions": [
+						{ "p2_grab_slam": "query.has_property('cw:action_state') && query.property('cw:action_state') == 18" },
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"p2_grab_slam": {
+					"animations": [ "p2_grab_slam" ],
+					"transitions": [
+						{ "p2_walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "p2_idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.16
+				}
+			}
+		}
+	}
+}
+
