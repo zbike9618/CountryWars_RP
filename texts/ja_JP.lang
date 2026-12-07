@@ -274,7 +274,6 @@ cw.messagebox.title=メッセージボックス
 cw.messagebox.delete.item.title=アイテムの破棄
 cw.messagebox.delete.item.body=アイテムは1分後に破棄されますがよろしいですか？
 
-cw.menu.adminchunk=管理者用チャンク設定
 cw.menu.adminchunk.set=管理者領土に設定
 cw.menu.adminchunk.remove=管理者領土を解除
 cw.menu.adminchunk.set.success=チャンク %s を管理者領土に設定しました
@@ -681,6 +680,9 @@ action.hint.exit.cw:airboard=スニークでエアボードから降りる
 
 
 ## レッドストーン
+cw.redstone.antenna.title=アンテナの設定
+cw.redstone.antenna.key=受信するチャンネルキーを入力
+cw.redstone.connector.title=コネクターの設定
 cw.redstone.connector.key=送信するチャンネルキーを入力
 
 ## 管理者コマンド
