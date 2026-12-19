@@ -1,0 +1,55 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "cw:fugeki",
+      "materials": {
+        "default": "entity_alphatest",
+        "spirit": "slime_outer",
+        "awakened": "entity_alphatest_glint"
+      },
+      "textures": {
+        "suzaku": "textures/entity/events/winter/fugeki_suzaku",
+        "genbu": "textures/entity/events/winter/fugeki_genbu",
+        "byakko": "textures/entity/events/winter/fugeki_byakko",
+        "seiryu": "textures/entity/events/winter/fugeki_seiryu",
+        "kouryu": "textures/entity/events/winter/fugeki_kouryu",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.fugeki"
+      },
+      "animations": {
+        "look_at_target": "animation.fugeki.look_at_target",
+        "walk": "animation.fugeki.walk",
+        "divine_parts": "animation.fugeki.divine_parts",
+        "idle": "animation.fugeki.idle",
+        "possess": "animation.fugeki.possess",
+        "awaken": "animation.fugeki.awaken",
+        "cast_bolt": "animation.fugeki.cast_bolt",
+        "cast_sky": "animation.fugeki.cast_sky",
+        "beam": "animation.fugeki.beam",
+        "shockwave": "animation.fugeki.shockwave",
+        "claw_combo": "animation.fugeki.claw_combo",
+        "leap_slam": "animation.fugeki.leap_slam",
+        "action_ctrl": "controller.animation.fugeki.action"
+      },
+      "scripts": {
+        "animate": [
+          "look_at_target",
+          "walk",
+          "divine_parts",
+          "action_ctrl"
+        ]
+      },
+      "spawn_egg": {
+        "base_color": "#F2D13B",
+        "overlay_color": "#B01E1E"
+      },
+      "render_controllers": [
+        "controller.render.fugeki",
+        "controller.render.fugeki_spirit"
+      ]
+    }
+  }
+}

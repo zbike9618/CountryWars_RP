@@ -1,0 +1,50 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:black_santa",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/black_santa"
+			},
+			"geometry": {
+				"default": "geometry.black_santa"
+			},
+			"spawn_egg": {
+				"base_color": "#1A1A22",
+				"overlay_color": "#B81828"
+			},
+			"scripts": {
+				"animate": [
+					"main_controller"
+				]
+			},
+			"animations": {
+				"idle": "animation.black_santa.idle",
+				"walk": "animation.black_santa.walk",
+				"sack_open": "animation.black_santa.sack_open",
+				"sack_suction": "animation.black_santa.sack_suction",
+				"sack_slam": "animation.black_santa.sack_slam",
+				"coal_windup": "animation.black_santa.coal_windup",
+				"coal_throw": "animation.black_santa.coal_throw",
+				"present_windup": "animation.black_santa.present_windup",
+				"present_toss": "animation.black_santa.present_toss",
+				"hook_windup": "animation.black_santa.hook_windup",
+				"hook_slash": "animation.black_santa.hook_slash",
+				"chimney_jump": "animation.black_santa.chimney_jump",
+				"chimney_drop": "animation.black_santa.chimney_drop",
+				"bell_windup": "animation.black_santa.bell_windup",
+				"bell_toll": "animation.black_santa.bell_toll",
+				"sleigh_windup": "animation.black_santa.sleigh_windup",
+				"sleigh_charge": "animation.black_santa.sleigh_charge",
+				"soot_step": "animation.black_santa.soot_step",
+				"main_controller": "controller.animation.black_santa.main"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			]
+		}
+	}
+}

@@ -1,0 +1,62 @@
+{
+  "format_version": "1.10.0",
+  "render_controllers": {
+    "controller.render.fugeki": {
+      "rebuild_animation_matrices": true,
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.suzaku",
+            "Texture.genbu",
+            "Texture.byakko",
+            "Texture.seiryu",
+            "Texture.kouryu"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        { "*": "q.property('cw:awakened') ? Material.awakened : Material.default" }
+      ],
+      "textures": [
+        "Array.skins[q.property('cw:form')]",
+        "Texture.enchanted"
+      ],
+      "part_visibility": [
+        { "*": true },
+        { "sp_*": false }
+      ]
+    },
+    "controller.render.fugeki_spirit": {
+      "rebuild_animation_matrices": true,
+      "arrays": {
+        "textures": {
+          "Array.skins": [
+            "Texture.suzaku",
+            "Texture.genbu",
+            "Texture.byakko",
+            "Texture.seiryu",
+            "Texture.kouryu"
+          ]
+        }
+      },
+      "geometry": "Geometry.default",
+      "materials": [
+        { "*": "q.property('cw:awakened') ? Material.awakened : Material.spirit" }
+      ],
+      "textures": [
+        "Array.skins[q.property('cw:form')]",
+        "Texture.enchanted"
+      ],
+      "part_visibility": [
+        { "*": false },
+        { "sp_root": true },
+        { "sp_suzaku_*": "q.property('cw:form') == 0" },
+        { "sp_genbu_*": "q.property('cw:form') == 1" },
+        { "sp_byakko_*": "q.property('cw:form') == 2" },
+        { "sp_seiryu_*": "q.property('cw:form') == 3" },
+        { "sp_kouryu_*": "q.property('cw:form') == 4" }
+      ]
+    }
+  }
+}

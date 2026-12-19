@@ -33,6 +33,14 @@
 				"ult_windup": "animation.cookie_man.ult_windup",
 				"ult_burst": "animation.cookie_man.ult_burst",
 				"hop_dodge": "animation.cookie_man.hop_dodge",
+				"boomerang_windup": "animation.cookie_man.boomerang_windup",
+				"boomerang_throw": "animation.cookie_man.boomerang_throw",
+				"wheel_windup": "animation.cookie_man.wheel_windup",
+				"wheel_roll": "animation.cookie_man.wheel_roll",
+				"clone_windup": "animation.cookie_man.clone_windup",
+				"clone_summon": "animation.cookie_man.clone_summon",
+				"dropkick_windup": "animation.cookie_man.dropkick_windup",
+				"dropkick_strike": "animation.cookie_man.dropkick_strike",
 				"main_controller": "controller.animation.cookie_man.main"
 			},
 			"render_controllers": [

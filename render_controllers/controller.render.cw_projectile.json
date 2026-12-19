@@ -20,7 +20,13 @@
 						"Geometry.bamboo_spear",
 						"Geometry.daruma_fireball",
 						"Geometry.gold_shuriken",
-						"Geometry.magma_pillar"
+						"Geometry.magma_pillar",
+						"Geometry.cookie_disc",
+						"Geometry.astral_crystal",
+						"Geometry.cursed_coal",
+						"Geometry.black_present",
+						"Geometry.candy_hook",
+						"Geometry.jade_magatama"
 					]
 				},
 				"textures": {
@@ -40,7 +46,13 @@
 						"Texture.crimson_bamboo",
 						"Texture.daruma_fireball",
 						"Texture.gold_shuriken",
-						"Texture.magma_pillar"
+						"Texture.magma_pillar",
+						"Texture.cookie_disc",
+						"Texture.astral_crystal",
+						"Texture.cursed_coal",
+						"Texture.black_present",
+						"Texture.candy_hook",
+						"Texture.jade_magatama"
 					]
 				}
 			},

@@ -1,0 +1,35 @@
+{
+	"format_version": "1.10.0",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "cw:mini_cookie",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/entity/events/winter/cookie_man"
+			},
+			"geometry": {
+				"default": "geometry.cookie_man"
+			},
+			"scripts": {
+				"animate": [
+					{
+						"walk": "query.modified_move_speed > 0.03"
+					},
+					{
+						"idle": "query.modified_move_speed <= 0.03"
+					}
+				]
+			},
+			"animations": {
+				"idle": "animation.cookie_man.idle",
+				"walk": "animation.cookie_man.walk"
+			},
+			"render_controllers": [
+				"controller.render.default"
+			]
+		}
+	}
+}
+

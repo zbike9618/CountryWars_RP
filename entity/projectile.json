@@ -21,14 +21,26 @@
 				"crimson_bamboo": "textures/entity/blocks/crimson_bamboo_spear",
 				"daruma_fireball": "textures/entity/blocks/daruma_fireball",
 				"gold_shuriken": "textures/entity/blocks/gold_shuriken",
-				"magma_pillar": "textures/entity/blocks/magma_pillar"
+				"magma_pillar": "textures/entity/blocks/magma_pillar",
+				"cookie_disc": "textures/entity/blocks/cookie_disc",
+				"astral_crystal": "textures/entity/blocks/astral_crystal",
+				"cursed_coal": "textures/entity/blocks/cursed_coal",
+				"black_present": "textures/entity/blocks/black_present",
+				"candy_hook": "textures/entity/blocks/candy_hook",
+				"jade_magatama": "textures/entity/blocks/jade_magatama"
 			},
 			"geometry": {
 				"block": "geometry.block",
 				"bamboo_spear": "geometry.bamboo_spear",
 				"daruma_fireball": "geometry.daruma_fireball",
 				"gold_shuriken": "geometry.gold_shuriken",
-				"magma_pillar": "geometry.magma_pillar"
+				"magma_pillar": "geometry.magma_pillar",
+				"cookie_disc": "geometry.cookie_disc",
+				"astral_crystal": "geometry.astral_crystal",
+				"cursed_coal": "geometry.cursed_coal",
+				"black_present": "geometry.black_present",
+				"candy_hook": "geometry.candy_hook",
+				"jade_magatama": "geometry.jade_magatama"
 			},
 			"scripts": {
 				"scale": "query.has_property('cw:scale') ? query.property('cw:scale') : 1.0"

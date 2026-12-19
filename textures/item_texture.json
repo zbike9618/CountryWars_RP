@@ -235,6 +235,60 @@
         },
         "cursed_sword": {
             "textures": "textures/items/cursed_sword"
+        },
+        "ice_bow": {
+            "textures": "textures/items/events/winter/ice_bow/bow"
+        },
+        "christ_cross": {
+            "textures": "textures/items/events/winter/christ_cross"
+        },
+        "mochi_pickaxe": {
+            "textures": "textures/items/events/winter/mochi_pickaxe"
+        },
+        "hatsuhinode_katana": {
+            "textures": "textures/items/events/winter/hatsuhinode_katana"
+        },
+        "kusanagi_sword": {
+            "textures": "textures/items/events/winter/kusanagi_sword"
+        },
+        "yata_mirror": {
+            "textures": "textures/items/events/winter/yata_mirror"
+        },
+        "yasakani_magatama": {
+            "textures": "textures/items/events/winter/yasakani_magatama"
+        },
+        "candy_cane_scythe": {
+            "textures": "textures/items/events/winter/candy_cane_scythe"
+        },
+        "wool_helmet": {
+            "textures": "textures/items/events/winter/wool_helmet"
+        },
+        "wool_chestplate": {
+            "textures": "textures/items/events/winter/wool_chestplate"
+        },
+        "wool_leggings": {
+            "textures": "textures/items/events/winter/wool_leggings"
+        },
+        "wool_boots": {
+            "textures": "textures/items/events/winter/wool_boots"
+        },
+        "kachimamori": {
+            "textures": "textures/items/events/winter/kachimamori"
+        },
+        "yakuyoke_omamori": {
+            "textures": "textures/items/events/winter/yakuyoke_omamori"
+        },
+        "kenkyaku_omamori": {
+            "textures": "textures/items/events/winter/kenkyaku_omamori"
+        },
+        "star_cookie_chakram": {
+            "textures": "textures/items/events/winter/star_cookie_chakram"
+        },
+        "dear_horn_lance": {
+            "textures": "textures/items/events/winter/dear_horn_lance"
+        },
+        "mochi": {
+            "textures": "textures/items/events/winter/mochi"
         }
     }
 }

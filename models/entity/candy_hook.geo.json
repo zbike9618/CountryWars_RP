@@ -1,0 +1,60 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.candy_hook",
+				"texture_width": 32,
+				"texture_height": 32,
+				"visible_bounds_width": 2.5,
+				"visible_bounds_height": 2,
+				"visible_bounds_offset": [0, 0.4, 0]
+			},
+			"bones": [
+				{
+					"name": "hook_blade",
+					"pivot": [0, 4, 0],
+					"cubes": [
+						{
+							"origin": [-1.4, 3, -9],
+							"size": [2.8, 2.4, 18],
+							"uv": {
+								"north": {"uv": [0, 0], "uv_size": [8, 8]},
+								"south": {"uv": [0, 0], "uv_size": [8, 8]},
+								"east": {"uv": [0, 0], "uv_size": [32, 8]},
+								"west": {"uv": [0, 0], "uv_size": [32, 8]},
+								"up": {"uv": [0, 0], "uv_size": [8, 32]},
+								"down": {"uv": [0, 0], "uv_size": [8, 32]}
+							}
+						},
+						{
+							"origin": [-1.5, 3, -11.5],
+							"size": [8.5, 2.6, 3],
+							"uv": {
+								"north": {"uv": [0, 8], "uv_size": [24, 8]},
+								"south": {"uv": [0, 8], "uv_size": [24, 8]},
+								"east": {"uv": [0, 8], "uv_size": [8, 8]},
+								"west": {"uv": [0, 8], "uv_size": [8, 8]},
+								"up": {"uv": [0, 8], "uv_size": [24, 8]},
+								"down": {"uv": [0, 8], "uv_size": [24, 8]}
+							}
+						},
+						{
+							"origin": [4.5, 3, -9],
+							"size": [2.8, 2.6, 7.5],
+							"uv": {
+								"north": {"uv": [0, 16], "uv_size": [8, 8]},
+								"south": {"uv": [0, 16], "uv_size": [8, 8]},
+								"east": {"uv": [0, 16], "uv_size": [16, 8]},
+								"west": {"uv": [0, 16], "uv_size": [16, 8]},
+								"up": {"uv": [0, 16], "uv_size": [8, 16]},
+								"down": {"uv": [0, 16], "uv_size": [8, 16]}
+							}
+						}
+					]
+				}
+			]
+		}
+	]
+}
+

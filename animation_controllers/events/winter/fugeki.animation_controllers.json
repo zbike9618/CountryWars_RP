@@ -1,0 +1,80 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.fugeki.action": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": ["idle"],
+          "blend_transition": 0.2,
+          "transitions": [
+            { "possess": "q.property('cw:anim') == 1" },
+            { "awaken": "q.property('cw:anim') == 2" },
+            { "cast_bolt": "q.property('cw:anim') == 3" },
+            { "cast_sky": "q.property('cw:anim') == 4" },
+            { "beam": "q.property('cw:anim') == 5" },
+            { "shockwave": "q.property('cw:anim') == 6" },
+            { "claw_combo": "q.property('cw:anim') == 7" },
+            { "leap_slam": "q.property('cw:anim') == 8" }
+          ]
+        },
+        "possess": {
+          "animations": ["possess"],
+          "blend_transition": 0.2,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 1" }
+          ]
+        },
+        "awaken": {
+          "animations": ["awaken"],
+          "blend_transition": 0.2,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 2" }
+          ]
+        },
+        "cast_bolt": {
+          "animations": ["cast_bolt"],
+          "blend_transition": 0.15,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 3" }
+          ]
+        },
+        "cast_sky": {
+          "animations": ["cast_sky"],
+          "blend_transition": 0.15,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 4" }
+          ]
+        },
+        "beam": {
+          "animations": ["beam"],
+          "blend_transition": 0.15,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 5" }
+          ]
+        },
+        "shockwave": {
+          "animations": ["shockwave"],
+          "blend_transition": 0.15,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 6" }
+          ]
+        },
+        "claw_combo": {
+          "animations": ["claw_combo"],
+          "blend_transition": 0.12,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 7" }
+          ]
+        },
+        "leap_slam": {
+          "animations": ["leap_slam"],
+          "blend_transition": 0.15,
+          "transitions": [
+            { "default": "q.property('cw:anim') != 8" }
+          ]
+        }
+      }
+    }
+  }
+}
