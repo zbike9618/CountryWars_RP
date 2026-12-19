@@ -16,6 +16,14 @@
 						{ "ult_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 7" },
 						{ "ult_burst": "query.has_property('cw:action_state') && query.property('cw:action_state') == 8" },
 						{ "hop_dodge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 9" },
+						{ "boomerang_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 10" },
+						{ "boomerang_throw": "query.has_property('cw:action_state') && query.property('cw:action_state') == 11" },
+						{ "wheel_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 12" },
+						{ "wheel_roll": "query.has_property('cw:action_state') && query.property('cw:action_state') == 13" },
+						{ "clone_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 14" },
+						{ "clone_summon": "query.has_property('cw:action_state') && query.property('cw:action_state') == 15" },
+						{ "dropkick_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 16" },
+						{ "dropkick_strike": "query.has_property('cw:action_state') && query.property('cw:action_state') == 17" },
 						{ "walk": "query.modified_move_speed > 0.05" }
 					],
 					"blend_transition": 0.12
@@ -28,6 +36,10 @@
 						{ "stomp_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 5" },
 						{ "ult_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 7" },
 						{ "hop_dodge": "query.has_property('cw:action_state') && query.property('cw:action_state') == 9" },
+						{ "boomerang_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 10" },
+						{ "wheel_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 12" },
+						{ "clone_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 14" },
+						{ "dropkick_windup": "query.has_property('cw:action_state') && query.property('cw:action_state') == 16" },
 						{ "idle": "query.modified_move_speed <= 0.05" }
 					],
 					"blend_transition": 0.12
@@ -103,9 +115,72 @@
 						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
 					],
 					"blend_transition": 0.1
+				},
+				"boomerang_windup": {
+					"animations": [ "boomerang_windup" ],
+					"transitions": [
+						{ "boomerang_throw": "query.has_property('cw:action_state') && query.property('cw:action_state') == 11" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"boomerang_throw": {
+					"animations": [ "boomerang_throw" ],
+					"transitions": [
+						{ "walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.12
+				},
+				"wheel_windup": {
+					"animations": [ "wheel_windup" ],
+					"transitions": [
+						{ "wheel_roll": "query.has_property('cw:action_state') && query.property('cw:action_state') == 13" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"wheel_roll": {
+					"animations": [ "wheel_roll" ],
+					"transitions": [
+						{ "walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.14
+				},
+				"clone_windup": {
+					"animations": [ "clone_windup" ],
+					"transitions": [
+						{ "clone_summon": "query.has_property('cw:action_state') && query.property('cw:action_state') == 15" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"clone_summon": {
+					"animations": [ "clone_summon" ],
+					"transitions": [
+						{ "walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.12
+				},
+				"dropkick_windup": {
+					"animations": [ "dropkick_windup" ],
+					"transitions": [
+						{ "dropkick_strike": "query.has_property('cw:action_state') && query.property('cw:action_state') == 17" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.08
+				},
+				"dropkick_strike": {
+					"animations": [ "dropkick_strike" ],
+					"transitions": [
+						{ "walk": "(!query.has_property('cw:action_state') || query.property('cw:action_state') == 0) && query.modified_move_speed > 0.05" },
+						{ "idle": "!query.has_property('cw:action_state') || query.property('cw:action_state') == 0" }
+					],
+					"blend_transition": 0.14
 				}
 			}
 		}
 	}
 }
-

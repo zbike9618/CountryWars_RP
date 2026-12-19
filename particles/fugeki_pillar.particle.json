@@ -1,0 +1,47 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "cw:fugeki_pillar",
+      "basic_render_parameters": {
+        "material": "particles_add",
+        "texture": "textures/particle/fugeki_pillar"
+      }
+    },
+    "components": {
+      "minecraft:emitter_rate_instant": {
+        "num_particles": 1
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 0.05
+      },
+      "minecraft:emitter_shape_point": {},
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": "variable.life ? variable.life : 0.45"
+      },
+      "minecraft:particle_initial_speed": 0,
+      "minecraft:particle_motion_dynamic": {},
+      "minecraft:particle_appearance_billboard": {
+        "size": [
+          "(variable.width ? variable.width : 1.6) * (1.1 - 0.35 * (v.particle_age / v.particle_lifetime))",
+          "variable.height ? variable.height : 4.5"
+        ],
+        "facing_camera_mode": "lookat_y",
+        "uv": {
+          "texture_width": 16,
+          "texture_height": 32,
+          "uv": [0, 0],
+          "uv_size": [16, 32]
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "color": [
+          "variable.has_color ? variable.color.r : 1.0",
+          "variable.has_color ? variable.color.g : 0.85",
+          "variable.has_color ? variable.color.b : 0.25",
+          "0.88 * (1.0 - Math.pow(v.particle_age / v.particle_lifetime, 1.8))"
+        ]
+      }
+    }
+  }
+}

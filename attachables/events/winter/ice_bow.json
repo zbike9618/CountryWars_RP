@@ -1,0 +1,60 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "cw:ice_bow",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/items/events/winter/ice_bow/bow",
+        "bow_pulling_0": "textures/items/events/winter/ice_bow/bow_pulling_0",
+        "bow_pulling_1": "textures/items/events/winter/ice_bow/bow_pulling_1",
+        "bow_pulling_2": "textures/items/events/winter/ice_bow/bow_pulling_2",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.bow_standby",
+        "bow_pulling_0": "geometry.bow_pulling_0",
+        "bow_pulling_1": "geometry.bow_pulling_1",
+        "bow_pulling_2": "geometry.bow_pulling_2"
+      },
+      "animations": {
+        "wield": "animation.cw.ice_bow.first_person",
+        "third": "animation.cw.ice_bow.third_person",
+        "wield_first_person_pull": "animation.bow.wield_first_person_pull",
+        "third_person_draw": "animation.cw.ice_bow.bow_and_arrow"
+      },
+      "scripts": {
+        "pre_animation": [
+          "variable.charge_amount = math.clamp((query.main_hand_item_max_duration - (query.main_hand_item_use_duration - query.frame_alpha + 1.0)) / 10.0, 0.0, 1.0f);",
+          "v.arrow = q.is_item_name_any('slot.weapon.offhand', 0, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 0, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 1, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 2, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 3, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 4, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 5, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 6, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 7, 'minecraft:arrow') || q.is_item_name_any('slot.hotbar', 8, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 0, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 1, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 2, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 3, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 4, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 5, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 6, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 7, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 8, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 9, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 10, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 11, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 12, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 13, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 14, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 15, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 16, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 17, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 18, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 19, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 20, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 21, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 22, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 23, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 24, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 25, 'minecraft:arrow') || q.is_item_name_any('slot.inventory', 26, 'minecraft:arrow');"
+        ],
+        "animate": [
+          {
+            "wield": "c.is_first_person"
+          },
+          {
+            "third": "!c.is_first_person"
+          },
+          {
+            "third_person_draw": "query.is_using_item && !c.is_first_person"
+          },
+          {
+            "wield_first_person_pull": "query.is_using_item && c.is_first_person && v.arrow"
+          }
+        ]
+      },
+      "render_controllers": [
+        {
+          "controller.render.cw_bow": "v.arrow"
+        },
+        {
+          "controller.render.armor": "!v.arrow"
+        }
+      ]
+    }
+  }
+}
+

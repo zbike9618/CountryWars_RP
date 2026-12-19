@@ -1,0 +1,927 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.fugeki.look_at_target": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation, -35, 35)",
+            "math.clamp(q.target_y_rotation, -55, 55)",
+            0
+          ]
+        },
+        "sp_suzaku_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.6, -25, 30) + 10",
+            "math.clamp(q.target_y_rotation * 0.65, -45, 45)",
+            0
+          ]
+        },
+        "sp_genbu_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.5, -20, 25)",
+            "math.clamp(q.target_y_rotation * 0.5, -35, 35)",
+            0
+          ]
+        },
+        "sp_genbu_snake_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.65, -25, 30) + 8",
+            "math.clamp(q.target_y_rotation * 0.65, -45, 45)",
+            0
+          ]
+        },
+        "sp_byakko_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.6, -25, 30) + 8",
+            "math.clamp(q.target_y_rotation * 0.65, -45, 45)",
+            0
+          ]
+        },
+        "sp_seiryu_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.6, -25, 30) + 12",
+            "math.clamp(q.target_y_rotation * 0.65, -45, 45)",
+            0
+          ]
+        },
+        "sp_kouryu_head": {
+          "rotation": [
+            "math.clamp(q.target_x_rotation * 0.6, -25, 30) + 14",
+            "math.clamp(q.target_y_rotation * 0.65, -45, 45)",
+            0
+          ]
+        }
+      }
+    },
+    "animation.fugeki.walk": {
+      "loop": true,
+      "bones": {
+        "rightLeg": {
+          "rotation": [
+            "(q.property('cw:form') == 4 ? 12 : math.cos(q.modified_distance_moved * 38.17) * 36 * q.modified_move_speed)",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "(q.property('cw:form') == 4 ? 18 : -math.cos(q.modified_distance_moved * 38.17) * 36 * q.modified_move_speed)",
+            0,
+            0
+          ]
+        },
+        "hakama_front": {
+          "rotation": [
+            "-math.abs(math.cos(q.modified_distance_moved * 38.17)) * 14 * q.modified_move_speed - 3",
+            0,
+            0
+          ]
+        },
+        "hakama_back": {
+          "rotation": [
+            "math.abs(math.cos(q.modified_distance_moved * 38.17)) * 12 * q.modified_move_speed + 4 + q.modified_move_speed * 8",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.fugeki.divine_parts": {
+      "loop": true,
+      "bones": {
+        "talisman_ring": {
+          "rotation": [
+            "math.sin(q.life_time * 90) * 4",
+            "math.cos(q.life_time * 75) * 4",
+            "q.life_time * (q.property('cw:awakened') ? 240 : (q.property('cw:anim') > 0 ? 180 : 65))"
+          ],
+          "position": [
+            0,
+            "math.sin(q.life_time * 120) * 0.5",
+            0
+          ]
+        },
+        "sp_suzaku_body": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 170) * 1.4",
+            0
+          ],
+          "rotation": [
+            "math.cos(q.life_time * 170) * 4",
+            0,
+            0
+          ]
+        },
+        "sp_suzaku_neck": {
+          "rotation": [
+            "math.sin(q.life_time * 170 - 30) * 6",
+            0,
+            0
+          ]
+        },
+        "sp_suzaku_wing_r": {
+          "rotation": [
+            "math.sin(q.life_time * 170) * 8",
+            "10 + math.sin(q.life_time * 170) * 22",
+            "math.cos(q.life_time * 170) * 14"
+          ]
+        },
+        "sp_suzaku_wing_r_tip": {
+          "rotation": [
+            0,
+            "math.sin(q.life_time * 170 - 45) * 24",
+            "math.cos(q.life_time * 170 - 45) * 16"
+          ]
+        },
+        "sp_suzaku_wing_l": {
+          "rotation": [
+            "math.sin(q.life_time * 170) * 8",
+            "-10 - math.sin(q.life_time * 170) * 22",
+            "-math.cos(q.life_time * 170) * 14"
+          ]
+        },
+        "sp_suzaku_wing_l_tip": {
+          "rotation": [
+            0,
+            "-math.sin(q.life_time * 170 - 45) * 24",
+            "-math.cos(q.life_time * 170 - 45) * 16"
+          ]
+        },
+        "sp_suzaku_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 140 - 40) * 10",
+            "math.cos(q.life_time * 110) * 6",
+            0
+          ]
+        },
+        "sp_genbu_body": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 95) * 1.0",
+            0
+          ],
+          "rotation": [
+            "16 + math.sin(q.life_time * 95) * 3",
+            "math.cos(q.life_time * 75) * 4",
+            0
+          ]
+        },
+        "sp_genbu_snake": {
+          "rotation": [
+            "math.sin(q.life_time * 140) * 6",
+            "math.cos(q.life_time * 120) * 10",
+            "math.sin(q.life_time * 105) * 5"
+          ],
+          "position": [
+            0,
+            "math.sin(q.life_time * 140) * 0.8",
+            0
+          ]
+        },
+        "sp_byakko_body": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 135) * 1.0",
+            0
+          ],
+          "rotation": [
+            "math.sin(q.life_time * 135) * 3",
+            0,
+            0
+          ]
+        },
+        "sp_byakko_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 155) * 10",
+            "math.cos(q.life_time * 130) * 24",
+            0
+          ]
+        },
+        "sp_seiryu_body": {
+          "position": [
+            "math.cos(q.life_time * 115) * 1.2",
+            "math.sin(q.life_time * 130) * 1.4",
+            0
+          ],
+          "rotation": [
+            0,
+            "math.cos(q.life_time * 115) * 6",
+            "math.sin(q.life_time * 115) * 4"
+          ]
+        },
+        "sp_seiryu_neck": {
+          "rotation": [
+            "math.sin(q.life_time * 130 - 35) * 7",
+            "math.cos(q.life_time * 115 - 35) * 8",
+            0
+          ]
+        },
+        "sp_seiryu_tail": {
+          "rotation": [
+            "math.sin(q.life_time * 150) * 12",
+            "math.cos(q.life_time * 140) * 22",
+            0
+          ]
+        },
+        "sp_kouryu_body": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 125) * 1.6",
+            0
+          ]
+        },
+        "sp_kouryu_neck": {
+          "rotation": [
+            "math.sin(q.life_time * 125 - 35) * 6",
+            "math.cos(q.life_time * 105) * 6",
+            0
+          ]
+        },
+        "sp_kouryu_wing_r": {
+          "rotation": [
+            0,
+            "12 + math.sin(q.life_time * 150) * 18",
+            "math.cos(q.life_time * 150) * 10"
+          ]
+        },
+        "sp_kouryu_wing_l": {
+          "rotation": [
+            0,
+            "-12 - math.sin(q.life_time * 150) * 18",
+            "-math.cos(q.life_time * 150) * 10"
+          ]
+        },
+        "sp_kouryu_halo": {
+          "rotation": [
+            0,
+            0,
+            "-q.life_time * (q.property('cw:awakened') ? 160 : 45)"
+          ],
+          "scale": [
+            "1.0 + math.sin(q.life_time * 180) * 0.05 + (q.property('cw:awakened') ? 0.14 : 0)",
+            "1.0 + math.sin(q.life_time * 180) * 0.05 + (q.property('cw:awakened') ? 0.14 : 0)",
+            1.0
+          ]
+        }
+      }
+    },
+    "animation.fugeki.idle": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "(q.property('cw:form') == 4 ? 4.0 : 0.0) + (q.property('cw:awakened') ? 2.5 : 0.0) + math.sin(q.life_time * 130) * (q.property('cw:form') == 4 ? 1.4 : 0.35)",
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            "math.sin(q.life_time * 120) * 2 + q.modified_move_speed * 8",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-24 + math.sin(q.life_time * 120) * 3",
+            -8,
+            10
+          ]
+        },
+        "staff": {
+          "rotation": [-66, 0, -8]
+        },
+        "leftArm": {
+          "rotation": [
+            "-52 + math.cos(q.life_time * 120) * 4",
+            26,
+            -10
+          ]
+        },
+        "sp_root": {
+          "position": [
+            0,
+            "(q.property('cw:awakened') ? 3.0 : 0.0) + math.sin(q.life_time * 110 - 35) * 1.5",
+            0
+          ],
+          "scale": [
+            "q.property('cw:awakened') ? 1.15 : 1.0",
+            "q.property('cw:awakened') ? 1.15 : 1.0",
+            "q.property('cw:awakened') ? 1.15 : 1.0"
+          ]
+        },
+        "sp_byakko_arm_r": {
+          "rotation": [
+            "math.sin(q.life_time * 135) * 6",
+            0,
+            0
+          ]
+        },
+        "sp_byakko_arm_l": {
+          "rotation": [
+            "-math.sin(q.life_time * 135) * 6",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.fugeki.possess": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.5,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.45": [0, 7, 0],
+            "1.0": [0, 7.5, 0],
+            "1.3": [0, 1, 0],
+            "1.5": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [0, 180, 0],
+            "1.0": [0, 360, 0],
+            "1.5": [0, 360, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [-18, 0, 0],
+            "1.0": [-22, 0, 0],
+            "1.25": [10, 0, 0],
+            "1.5": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.45": [-115, -25, 45],
+            "1.0": [-125, -30, 55],
+            "1.25": [-35, -5, 15],
+            "1.5": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.45": [-15, 0, -20],
+            "1.0": [-15, 0, -20],
+            "1.25": [-55, 0, -10],
+            "1.5": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.45": [-115, 25, -45],
+            "1.0": [-125, 30, -55],
+            "1.25": [-65, 20, -20],
+            "1.5": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "scale": {
+            "0.0": [0.12, 0.12, 0.12],
+            "0.35": [0.75, 0.75, 0.75],
+            "0.65": [1.14, 1.14, 1.14],
+            "1.1": [1.02, 1.02, 1.02],
+            "1.5": [1.0, 1.0, 1.0]
+          },
+          "position": {
+            "0.0": [0, -10, -5],
+            "0.55": [0, 6, 0],
+            "1.1": [0, 3, 0],
+            "1.5": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [20, 0, 0],
+            "0.6": [-14, 0, 0],
+            "1.1": [-8, 0, 0],
+            "1.5": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.awaken": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 2.0,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 2, 0],
+            "0.5": [0, 4, 0],
+            "1.1": [0, 12, 0],
+            "1.7": [0, 8, 0],
+            "2.0": [0, 6.5, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [18, 0, 0],
+            "0.5": [25, 0, 0],
+            "1.0": [-28, 0, 0],
+            "1.6": [-18, 0, 0],
+            "2.0": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-45, 30, 10],
+            "0.5": [-75, 45, 10],
+            "1.0": [-135, -35, 65],
+            "1.6": [-120, -25, 50],
+            "2.0": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-45, 0, 0],
+            "1.0": [0, 0, -25],
+            "1.6": [-20, 0, -15],
+            "2.0": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-45, -30, -10],
+            "0.5": [-75, -45, -10],
+            "1.0": [-135, 35, -65],
+            "1.6": [-120, 25, -50],
+            "2.0": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "scale": {
+            "0.0": [0.3, 0.3, 0.3],
+            "0.5": [0.6, 0.6, 0.6],
+            "1.0": [1.28, 1.28, 1.28],
+            "1.6": [1.18, 1.18, 1.18],
+            "2.0": [1.15, 1.15, 1.15]
+          },
+          "position": {
+            "0.0": [0, -6, -4],
+            "0.5": [0, -2, -2],
+            "1.0": [0, 9, 1],
+            "2.0": [0, 3, 0]
+          },
+          "rotation": {
+            "0.0": [22, 0, 0],
+            "0.5": [25, 0, 0],
+            "1.0": [-20, 0, 0],
+            "1.6": [-10, 0, 0],
+            "2.0": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.cast_bolt": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 0.9,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-5, 25, 0],
+            "0.45": [8, -18, 0],
+            "0.9": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.25": [-115, 15, 20],
+            "0.45": [-85, -10, 5],
+            "0.7": [-85, -10, 5],
+            "0.9": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.25": [15, 0, 0],
+            "0.45": [85, 0, 0],
+            "0.7": [85, 0, 0],
+            "0.9": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.25": [-40, -20, -25],
+            "0.45": [-95, 12, -5],
+            "0.9": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.25": [0, 3, 2],
+            "0.45": [0, -1, -5],
+            "0.9": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-10, 0, 0],
+            "0.45": [14, 0, 0],
+            "0.9": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_r": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.25": [-45, -20, 20],
+            "0.45": [25, 25, -15],
+            "0.9": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_l": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.35": [-45, 20, -20],
+            "0.55": [25, -25, 15],
+            "0.9": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.cast_sky": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.4,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.4": [0, 3.5, 0],
+            "1.0": [0, 4.0, 0],
+            "1.4": [0, 0, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.4": [-14, 0, 0],
+            "1.0": [-16, 0, 0],
+            "1.4": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.4": [-155, -10, 18],
+            "1.0": [-160, -10, 22],
+            "1.4": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.4": [65, 0, 0],
+            "1.0": [68, 0, 0],
+            "1.4": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.4": [-145, 15, -18],
+            "1.0": [-150, 15, -22],
+            "1.4": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.45": [0, 6.5, 0],
+            "1.0": [0, 7.0, 0],
+            "1.4": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.45": [-18, 0, 0],
+            "1.0": [-20, 0, 0],
+            "1.4": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.beam": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.8,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.5": [0, 2.5, 1.5],
+            "0.75": [0, 2.5, -1.0],
+            "1.4": [0, 2.5, -0.5],
+            "1.8": [0, 0, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [-12, 15, 0],
+            "0.75": [10, 0, 0],
+            "1.4": [10, 0, 0],
+            "1.8": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.5": [-120, 20, 25],
+            "0.75": [-90, 8, 5],
+            "1.4": [-90, 8, 5],
+            "1.8": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.5": [-20, 0, 0],
+            "0.75": [90, 0, 0],
+            "1.4": [90, 0, 0],
+            "1.8": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.5": [-65, 35, -15],
+            "0.75": [-92, -12, -5],
+            "1.4": [-92, -12, -5],
+            "1.8": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.5": [0, 4, 4],
+            "0.75": [0, -3, -7],
+            "1.4": [0, -3, -6],
+            "1.8": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.5": [-16, 0, 0],
+            "0.75": [18, 0, 0],
+            "1.4": [18, 0, 0],
+            "1.8": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.shockwave": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.25,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.35": [0, 5.5, 0],
+            "0.55": [0, -1.5, 0],
+            "0.9": [0, -1.0, 0],
+            "1.25": [0, 0, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.35": [-16, 0, 0],
+            "0.55": [22, 0, 0],
+            "0.9": [18, 0, 0],
+            "1.25": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.35": [-135, -5, 10],
+            "0.55": [-35, -5, 8],
+            "0.9": [-35, -5, 8],
+            "1.25": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.35": [45, 0, 0],
+            "0.55": [-55, 0, 0],
+            "0.9": [-55, 0, 0],
+            "1.25": [-66, 0, -8]
+          },
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.35": [0, 3, 0],
+            "0.55": [0, -3, 0],
+            "1.25": [0, 0, 0]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.35": [-120, 20, -30],
+            "0.55": [-25, -15, -45],
+            "1.25": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.35": [0, 8, 2],
+            "0.55": [0, -4, -4],
+            "0.9": [0, -3, -3],
+            "1.25": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.35": [-20, 0, 0],
+            "0.55": [22, 0, 0],
+            "0.9": [16, 0, 0],
+            "1.25": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.claw_combo": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.1,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [10, 0, 0],
+            "0.2": [18, 32, 0],
+            "0.4": [18, -35, 0],
+            "0.65": [18, 35, 0],
+            "0.85": [24, 0, 0],
+            "1.1": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.2": [-115, -35, 35],
+            "0.4": [-55, 40, -25],
+            "0.65": [-110, -20, 25],
+            "0.85": [-75, 25, -15],
+            "1.1": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.2": [30, 0, 0],
+            "0.85": [60, 0, 0],
+            "1.1": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.2": [-45, -25, -20],
+            "0.4": [-120, 35, -35],
+            "0.65": [-55, -40, 25],
+            "0.85": [-85, -25, 15],
+            "1.1": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.2": [0, -2, -5],
+            "0.85": [0, -3, -7],
+            "1.1": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.2": [16, 12, 0],
+            "0.4": [16, -14, 0],
+            "0.65": [16, 14, 0],
+            "0.85": [22, 0, 0],
+            "1.1": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_r": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.18": [-65, -30, 30],
+            "0.35": [30, 40, -25],
+            "0.65": [-70, -25, 25],
+            "0.85": [25, 35, -20],
+            "1.1": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_l": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.35": [-65, 30, -30],
+            "0.55": [30, -40, 25],
+            "0.7": [-70, 25, -25],
+            "0.85": [25, -35, 20],
+            "1.1": [0, 0, 0]
+          }
+        }
+      }
+    },
+    "animation.fugeki.leap_slam": {
+      "loop": "hold_on_last_frame",
+      "animation_length": 1.6,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.25": [0, -2, 0],
+            "0.75": [0, 6, 0],
+            "1.15": [0, 6, 0],
+            "1.35": [0, -2, 0],
+            "1.6": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.35": [-15, 0, 0],
+            "1.0": [-15, 0, 0],
+            "1.35": [18, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [15, 0, 0],
+            "0.75": [-22, 0, 0],
+            "1.15": [-25, 0, 0],
+            "1.35": [28, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [-24, -8, 10],
+            "0.75": [-155, -15, 25],
+            "1.15": [-165, -15, 25],
+            "1.35": [-30, 15, 10],
+            "1.6": [-24, -8, 10]
+          }
+        },
+        "staff": {
+          "rotation": {
+            "0.0": [-66, 0, -8],
+            "0.75": [40, 0, 0],
+            "1.15": [40, 0, 0],
+            "1.35": [85, 0, 0],
+            "1.6": [-66, 0, -8]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [-52, 26, -10],
+            "0.75": [-155, 15, -25],
+            "1.15": [-165, 15, -25],
+            "1.35": [-30, -15, -10],
+            "1.6": [-52, 26, -10]
+          }
+        },
+        "sp_root": {
+          "position": {
+            "0.0": [0, 0, 0],
+            "0.25": [0, -3, 1],
+            "0.75": [0, 10, 2],
+            "1.15": [0, 10, 2],
+            "1.35": [0, -5, -6],
+            "1.6": [0, 0, 0]
+          },
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.75": [-22, 0, 0],
+            "1.15": [-24, 0, 0],
+            "1.35": [26, 0, 0],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_r": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.75": [-75, -20, 25],
+            "1.15": [-80, -20, 25],
+            "1.35": [35, 20, -15],
+            "1.6": [0, 0, 0]
+          }
+        },
+        "sp_byakko_arm_l": {
+          "rotation": {
+            "0.0": [0, 0, 0],
+            "0.75": [-75, 20, -25],
+            "1.15": [-80, 20, -25],
+            "1.35": [35, -20, 15],
+            "1.6": [0, 0, 0]
+          }
+        }
+      }
+    }
+  }
+}
