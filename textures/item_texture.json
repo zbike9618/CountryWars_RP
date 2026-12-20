@@ -289,6 +289,9 @@
         },
         "mochi": {
             "textures": "textures/items/events/winter/mochi"
+        },
+        "key": {
+            "textures": "textures/items/events/winter/key"
         }
     }
 }
