@@ -111,6 +111,7 @@ cw.scform.permissions.tax_manage=Set Tax Rates
 cw.scform.permissions.war_manage=Manage War/Peace
 cw.scform.permissions.chunk_buy=Buy Land
 cw.scform.permissions.chunk_sell=Sell Land
+cw.scform.permissions.chunk_edit=Manage Land Permissions
 
 ## Diplomacy System
 cw.scform.diplomacy=Diplomacy
@@ -373,6 +374,24 @@ cw.chunk.break=§c§lTerritory of %s. Cannot break!§r
 cw.chunk.place=§c§lTerritory of %s. Cannot place!§r
 cw.chunk.interact=§c§lTerritory of %s. Cannot interact!§r
 cw.chunk.hurt=§c§lTerritory of %s. Cannot hurt!§r
+##plotchunk
+cw.plotchunk.notowned=This chunk does not belong to any country.
+cw.plotchunk.admin=Permissions cannot be set for Admin Territory.
+cw.plotchunk.notyourcountry=This chunk is not your country's territory.
+cw.plotchunk.nopermission=You do not have permission to manage land permissions.
+cw.plotchunk.success=Updated permissions for %s chunk(s).
+cw.plotchunk.form.title=Land Permission Settings
+cw.plotchunk.form.option.default=Default (follow country settings)
+cw.plotchunk.form.option.citizen=Citizens only
+cw.plotchunk.form.option.chunk_edit=Citizens with "Manage Land Permissions"
+cw.plotchunk.form.option.ally=Citizens and allies with "Manage Land Permissions"
+cw.plotchunk.form.label.break=Break Blocks
+cw.plotchunk.form.label.place=Place Blocks
+cw.plotchunk.form.label.interact=Interact with Blocks
+cw.plotchunk.form.label.attack_player=Attack Players
+cw.plotchunk.form.label.attack_entity=Attack Entities
+cw.plotchunk.form.toggle.delete=Delete settings and restore defaults
+cw.plotchunk.form.toggle.apply_connected=Apply to all connected territory of your country
 ##home
 cw.home.menu.add=Add Home
 cw.home.menu.update=Overwrite/Update Location
