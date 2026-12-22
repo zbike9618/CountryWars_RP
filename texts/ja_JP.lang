@@ -111,6 +111,7 @@ cw.scform.permissions.tax_manage=税率の設定
 cw.scform.permissions.war_manage=宣戦布告・講和の管理
 cw.scform.permissions.chunk_buy=土地の購入
 cw.scform.permissions.chunk_sell=土地の売却
+cw.scform.permissions.chunk_edit=土地の権限設定
 
 ## 外交システム (Diplomacy)
 cw.scform.diplomacy=外交
@@ -375,6 +376,24 @@ cw.chunk.break=§c§lこのチャンクは %s の領土なので壊せません�
 cw.chunk.place=§c§lこのチャンクは %s の領土なので置けません！§r
 cw.chunk.interact=§c§lこのチャンクは %s の領土なので触れません！§r
 cw.chunk.hurt=§c§lこのチャンクは %s の領土なので傷つけません！§r
+##plotchunk
+cw.plotchunk.notowned=このチャンクはどの国の領土でもありません
+cw.plotchunk.admin=管理者領土の権限は設定できません
+cw.plotchunk.notyourcountry=自分の国の領土ではありません
+cw.plotchunk.nopermission=土地の権限設定をする権限がありません
+cw.plotchunk.success=%s チャンクの権限設定を更新しました
+cw.plotchunk.form.title=土地の権限設定
+cw.plotchunk.form.option.default=デフォルト（国の設定に従う）
+cw.plotchunk.form.option.citizen=自国民のみ
+cw.plotchunk.form.option.chunk_edit=「土地の権限設定」の権限を持つ自国民のみ
+cw.plotchunk.form.option.ally=「土地の権限設定」の権限を持つ自国民と同盟国民
+cw.plotchunk.form.label.break=ブロックの破壊
+cw.plotchunk.form.label.place=ブロックの設置
+cw.plotchunk.form.label.interact=ブロックへの干渉
+cw.plotchunk.form.label.attack_player=プレイヤーへの攻撃
+cw.plotchunk.form.label.attack_entity=エンティティへの攻撃
+cw.plotchunk.form.toggle.delete=設定を削除してデフォルトに戻す
+cw.plotchunk.form.toggle.apply_connected=つながっている自国の領土すべてに適用
 ##home
 cw.home.menu.add=ホームを追加
 cw.home.menu.update=位置を上書き/更新
