@@ -232,6 +232,20 @@ cw.war.nozanki=§c残機がもうありません
 cw.war.finish.invade=§a[CountryWars] §6%s§rが§6%s§rの領土を全て征服しました
 cw.war.finish.killall=§a[CountryWars] §6%s§rが§6%s§rの国民を全滅させました
 cw.war.finish.force=§a[CountryWars] §6%s§rが解体されたため、§6%s§rとの戦争が強制終了されました。
+cw.warform.declare.error.gone=§c国が解体されたため、宣戦布告できませんでした。
+cw.warform.declare.error.atwar=§c%s§r§c とはすでに戦争中です。
+cw.warform.declare.error.nochunk=%s§r は領土を持っていないため、宣戦布告できません。
+cw.warform.declare.error.treasury=§c国庫がマイナス（¥%s）のため、宣戦布告できません。国庫を 0 以上に戻してください。
+cw.warform.declare.error.debt=§c所持金がマイナスの国民がいるため、宣戦布告できません。国民全員の所持金を 0 以上に戻してください。
+cw.warform.declare.error.offline=§c%s§r§c の国民が誰もオンラインではないため、宣戦布告できません。
+cw.warform.declare.error.balance=§cオンラインの人数の差が大きすぎるため、宣戦布告できません。（自国 %s人 / %s§r§c %s人）\n差が2人以内か、多い方の国の人数の半分（端数は切り上げ）以内のときに宣戦布告できます。
+cw.war.invade.error.wasteland=§cここはどの国の領土でもないため、侵攻できません。戦争相手の領土の中で実行してください。
+cw.war.invade.error.admin=§cここは運営の土地のため、侵攻できません。
+cw.war.invade.error.own=§cここは自分の国の領土のため、侵攻できません。戦争相手の領土の中で実行してください。
+cw.war.invade.error.notwar=§cここは %s§r§c の領土ですが、この国とは戦争中ではないため、侵攻できません。侵攻するには、先に /war で宣戦布告してください。
+cw.war.invade.error.notag=§c戦争への参加がまだ反映されていないため、侵攻できません（戦争中に国に入った場合など）。サーバーに入り直すと侵攻できるようになります。
+cw.war.invade.error.ongoing=§cこのチャンクはすでに侵攻中です。出ているコアを壊すと征服できます。
+cw.war.peace.insufficient.country=§c%s§r§c の国庫が足りないため、講和は成立しませんでした。国庫にお金を入れるか金額を下げてから、もう一度講和を提案してください。
 
 ##stock
 cw.stock.title=株価推移 (%s)

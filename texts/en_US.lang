@@ -230,6 +230,20 @@ cw.war.nozanki=No respawns remaining.
 cw.war.finish.invade=§a[CountryWars] §6%s§r conquered all of §6%s§r's territory.
 cw.war.finish.killall=§a[CountryWars] §6%s§r annihilated §6%s§r's population.
 cw.war.finish.force=§a[CountryWars] §6%s§r disbanded; war with §6%s§r terminated.
+cw.warform.declare.error.gone=§cCould not declare war because the country was disbanded.
+cw.warform.declare.error.atwar=§cYou are already at war with %s§r§c.
+cw.warform.declare.error.nochunk=Cannot declare war because %s§r has no territory.
+cw.warform.declare.error.treasury=§cCannot declare war because your treasury is negative (¥%s). Bring it back to 0 or more.
+cw.warform.declare.error.debt=§cCannot declare war because a member of your country has a negative balance. Every member needs a balance of 0 or more.
+cw.warform.declare.error.offline=§cCannot declare war because no members of %s§r§c are online.
+cw.warform.declare.error.balance=§cCannot declare war because the difference in online players is too large. (Your country: %s / %s§r§c: %s)\nThe difference must be 2 or less, or at most half of the larger side (rounded up).
+cw.war.invade.error.wasteland=§cCannot invade here because no country owns this land. Use this inside the territory of a country you are at war with.
+cw.war.invade.error.admin=§cCannot invade here because this land belongs to the server admins.
+cw.war.invade.error.own=§cCannot invade your own territory. Use this inside the territory of a country you are at war with.
+cw.war.invade.error.notwar=§cCannot invade here because you are not at war with %s§r§c, which owns this land. Declare war with /war first.
+cw.war.invade.error.notag=§cCannot invade because you are not registered in this war yet (for example, you joined the country during the war). Rejoin the server to be able to invade.
+cw.war.invade.error.ongoing=§cThis chunk is already being invaded. Destroy its core to conquer it.
+cw.war.peace.insufficient.country=§cPeace was not finalized because the treasury of %s§r§c does not have enough money. Add money to it or lower the amount, then propose peace again.
 
 ##stock
 cw.stock.title=Stock Trend (%s)
