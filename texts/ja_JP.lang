@@ -619,6 +619,7 @@ item.cw:wool_boots=羊毛のブーツ
 item.cw:kachimamori=勝守
 item.cw:yakuyoke_omamori=厄除守
 item.cw:kenkyaku_omamori=健脚守
+item.cw:key=古びた鍵
 
 item.cw:tank_template=戦車アタッチメント
 item.cw:fast_tank_template=戦車アタッチメント(移動)
@@ -788,6 +789,8 @@ item.cw:dear_horn_lance=ディアホーン・ランス
 item.cw:dear_horn_lance.name=ディアホーン・ランス
 item.cw:mochi=お餅
 item.cw:mochi.name=お餅
+item.cw:present_box=プレゼントボックス
+item.cw:present_box.name=プレゼントボックス
 entity.cw:mini_cookie.name=ミニクッキーマン
 entity.cw:black_santa.name=ブラックサンタ
 item.spawn_egg.entity.cw:black_santa.name=ブラックサンタのスポーンエッグ
